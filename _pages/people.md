@@ -21,7 +21,7 @@ author_profile: true
 
     <img src="/images/ayush.jpeg" alt="drawing" width="200"/>
 
-2. Ph.D. Michal Zimmerman => postdoc @ UC Berkeley
+2. Ph.D. Michal Zimmerman => postdoc @ Max Planck Institute for the Physics of Complex Systems
 
     <img src="/images/Michal.jpg" alt="drawing" width="200"/>
 
