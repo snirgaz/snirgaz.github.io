@@ -15,6 +15,8 @@ author_profile: true
 
 2. M.Sc. David Ackerman (david.ackerman@mail.huji.ac.il )
 
+    <img src="/images/david.jpg" alt="drawing" width="200"/>
+
 ## Alumni
 
 1. Ph.D. Ayush De (2026) => postdoc @ Singapore University of Technology and Design
