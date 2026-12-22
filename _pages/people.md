@@ -13,7 +13,7 @@ author_profile: true
 
     <img src="/images/omer.jpg" alt="drawing" width="200"/>
 
-2. M.Sc. David Ackerman
+2. M.Sc. David Ackerman (david.ackerman@mail.huji.ac.il )
 
 ## Alumni
 
