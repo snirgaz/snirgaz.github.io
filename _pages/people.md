@@ -17,7 +17,7 @@ author_profile: true
 
 ## Alumni
 
-1. Ph.D. Ayush De => postdoc with Dario Poletti @ Singapore University of Technology and Design
+1. Ph.D. Ayush De => postdoc @ Singapore University of Technology and Design
 
     <img src="/images/ayush.jpeg" alt="drawing" width="200"/>
 
